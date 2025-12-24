@@ -1,0 +1,9 @@
+<h3>Device Token:</h3>
+<p id="tokenDisplay">Loading token...</p>
+<ul>
+    <li *ngFor="let book of books(); let i = index; trackBy: trackById">
+      {{ book.title }} - {{ book.author }}
+      <span *ngIf="book.isLastBook">(آخر كتاب)</span>
+    </li>
+  </ul>
+  

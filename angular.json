@@ -17,11 +17,18 @@
             "tsConfig": "tsconfig.app.json",
             "assets": [
               {
+
                 "glob": "**/*",
-                "input": "public"
-              }
+                "input": "public",
+              },
+                "src/firebase-messaging-sw.js"
+
+
+                
+              
             ],
             "styles": [
+              "src/custom-theme.scss",
               "src/styles.css"
             ]
           },
@@ -81,5 +88,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "5a605f50-3fe6-4c83-98fa-b1a81ed59e32"
   }
 }
